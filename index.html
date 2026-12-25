@@ -1,0 +1,819 @@
+<!doctype html>
+<html lang="en" id="top">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kodex Designs — Visual, Web &amp; Interactive Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Hidden SVG Pattern Definitions for Halftone & Dividers -->
+    <svg class="svg-defs" aria-hidden="true">
+      <defs>
+        <pattern
+          id="halftone-dots"
+          x="0"
+          y="0"
+          width="6"
+          height="6"
+          patternUnits="userSpaceOnUse"
+        >
+          <circle cx="2" cy="2" r="1.15" fill="#141311" fill-opacity="0.3" />
+        </pattern>
+        <pattern
+          id="checker-strip"
+          x="0"
+          y="0"
+          width="12"
+          height="12"
+          patternUnits="userSpaceOnUse"
+        >
+          <rect x="0" y="0" width="6" height="6" fill="currentColor" />
+          <rect x="6" y="6" width="6" height="6" fill="currentColor" />
+        </pattern>
+      </defs>
+    </svg>
+
+    <!-- Sticky Top Utility Bar -->
+    <header class="site-header">
+      <div class="utility-strip">
+        <div class="status-group">
+          <span class="badge-stamp">PORTFOLIO ARCHIVE</span>
+          <span>BROOKLYN, NY — AVAILABLE WORLDWIDE</span>
+        </div>
+        <div class="controls-group">
+          <button
+            type="button"
+            class="util-btn"
+            id="scaleToggle"
+            aria-pressed="false"
+          >
+            Text Size: Default
+          </button>
+          <button
+            type="button"
+            class="util-btn"
+            id="themeToggle"
+            aria-pressed="false"
+          >
+            Paper: Yellow Stock
+          </button>
+        </div>
+      </div>
+
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="hero-kicker">Active Since 2024</p>
+          <h1 class="riso-title">ALEX MERCER</h1>
+          <p class="hero-lead">
+            Independent digital designer and frontend developer crafting fast,
+            tactile websites, brand systems, and editorial photography for
+            studios and startups.
+          </p>
+          <div class="hero-actions">
+            <a href="#work" class="btn-primary">Browse Selected Work</a>
+            <a href="#contact" class="btn-secondary">Start a Project</a>
+          </div>
+        </div>
+
+        <!-- Pinned Hero Featured Polaroid / Card -->
+        <aside class="hero-featured tilt-right" aria-label="Featured highlight">
+          <div class="tape-strip" aria-hidden="true"></div>
+          <div class="frame-box">
+            <img
+              src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=80"
+              alt="Analog camera lens and printed proof sheets on a desk"
+            />
+            <svg class="halftone-overlay" aria-hidden="true">
+              <rect width="100%" height="100%" fill="url(#halftone-dots)" />
+            </svg>
+            <span class="frame-number">SHEET 00</span>
+          </div>
+          <div class="featured-caption">
+            <strong>Current Focus</strong>
+            <span
+              >Design systems, zero-bloat web applications, and editorial
+              photography.</span
+            >
+          </div>
+        </aside>
+      </div>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#work">01. Work</a>
+        <a href="#services">02. Services</a>
+        <a href="#experience">03. Experience</a>
+        <a href="#skills">04. Toolkit</a>
+        <a href="#testimonials">05. Notes</a>
+        <a href="#contact">06. Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <!-- 01. Selected Work with Filter, Search & Lightbox -->
+      <section id="work" class="section-block">
+        <div class="section-head">
+          <div>
+            <span class="section-index">SECTION 01</span>
+            <h2>Selected Work</h2>
+          </div>
+
+          <div class="work-controls">
+            <div
+              class="filter-bar"
+              role="group"
+              aria-label="Filter projects by category"
+            >
+              <button
+                type="button"
+                class="filter-btn is-active"
+                data-filter="all"
+              >
+                All (06)
+              </button>
+              <button type="button" class="filter-btn" data-filter="web">
+                Web Apps
+              </button>
+              <button type="button" class="filter-btn" data-filter="design">
+                Visual Design
+              </button>
+              <button
+                type="button"
+                class="filter-btn"
+                data-filter="photography"
+              >
+                Photography
+              </button>
+            </div>
+            <label class="search-wrap" aria-label="Search projects">
+              <input
+                type="search"
+                id="projectSearch"
+                placeholder="Filter by keyword..."
+              />
+            </label>
+          </div>
+        </div>
+
+        <p class="section-note">
+          Click a card to square it on the sheet and preview details, or open
+          the full case study modal.
+        </p>
+
+        <div class="contact-sheet" id="projectGrid">
+          <!-- Project 1 -->
+          <article
+            class="print-card tilt-left"
+            data-category="web"
+            data-title="Modular Task &amp; Focus Workspace"
+            data-year="2026"
+            data-role="Product Design &amp; Frontend Engineering"
+            data-stack="HTML5, CSS Grid, Vanilla JavaScript, LocalStorage"
+            data-summary="A fast, offline-capable task manager and timer interface built without external frameworks so it loads instantaneously on any device."
+            data-challenge="Existing productivity tools required heavy accounts and slow cloud sync for simple daily planning."
+            data-outcome="Delivered a single-page application under 25 KB with keyboard shortcuts, custom themes, and JSON export."
+            data-live="#"
+            data-repo="#"
+            tabindex="0"
+          >
+            <div class="tape-strip" aria-hidden="true"></div>
+            <div class="frame-box">
+              <img
+                src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=900&q=80"
+                alt="Open notebooks and printed index sheets on a wooden desk"
+                loading="lazy"
+              />
+              <svg class="halftone-overlay" aria-hidden="true">
+                <rect width="100%" height="100%" fill="url(#halftone-dots)" />
+              </svg>
+              <span class="frame-number">FRAME 01A</span>
+            </div>
+            <div class="card-body">
+              <span class="card-tag">WEB APP / 2026</span>
+              <h3>Modular Task &amp; Focus Workspace</h3>
+              <p>
+                Offline-first productivity board with Pomodoro intervals,
+                keyboard navigation, and instant JSON backups.
+              </p>
+              <div class="card-footer-row">
+                <button type="button" class="open-modal-btn">
+                  Open Case Study
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article
+            class="print-card tilt-right"
+            data-category="photography"
+            data-title="Night Stage &amp; Crowd Documentary"
+            data-year="2026"
+            data-role="Editorial Photography &amp; Color Grading"
+            data-stack="35mm Prime, RAW Capture, Custom Grain Curves"
+            data-summary="Editorial concert series capturing backstage preparation, stage lighting silhouettes, and crowd energy across East Coast venues."
+            data-challenge="Extreme low-light rooms with harsh LED stage backlighting and fast subject movement."
+            data-outcome="Produced a 30-print physical zine and a high-contrast digital exhibition gallery."
+            data-live="#"
+            data-repo="#"
+            tabindex="0"
+          >
+            <div class="tape-strip" aria-hidden="true"></div>
+            <div class="frame-box">
+              <img
+                src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=900&q=80"
+                alt="Concert stage lights and audience silhouettes at night"
+                loading="lazy"
+              />
+              <svg class="halftone-overlay" aria-hidden="true">
+                <rect width="100%" height="100%" fill="url(#halftone-dots)" />
+              </svg>
+              <span class="frame-number">FRAME 02B</span>
+            </div>
+            <div class="card-body">
+              <span class="card-tag">PHOTOGRAPHY / 2026</span>
+              <h3>Night Stage &amp; Crowd Documentary</h3>
+              <p>
+                High-contrast live music series shot in low light and finished
+                with analog halftone and grain treatments.
+              </p>
+              <div class="card-footer-row">
+                <button type="button" class="open-modal-btn">
+                  Open Case Study
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article
+            class="print-card tilt-slight-right"
+            data-category="design"
+            data-title="Independent Record Label Identity"
+            data-year="2025"
+            data-role="Art Direction &amp; Print Packaging"
+            data-stack="Typography Systems, Risograph Separation, Vinyl Sleeves"
+            data-summary="Complete visual identity, sleeve templates, and tour poster system for a Chicago independent electronic label."
+            data-challenge="The label needed a repeatable template system that could be printed affordably in two-color runs."
+            data-outcome="Created modular grid templates and custom stamp assets used across twelve consecutive vinyl releases."
+            data-live="#"
+            data-repo="#"
+            tabindex="0"
+          >
+            <div class="tape-strip" aria-hidden="true"></div>
+            <div class="frame-box">
+              <img
+                src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=900&q=80"
+                alt="Production slate and camera rig on set"
+                loading="lazy"
+              />
+              <svg class="halftone-overlay" aria-hidden="true">
+                <rect width="100%" height="100%" fill="url(#halftone-dots)" />
+              </svg>
+              <span class="frame-number">FRAME 03C</span>
+            </div>
+            <div class="card-body">
+              <span class="card-tag">VISUAL DESIGN / 2025</span>
+              <h3>Independent Record Label Identity</h3>
+              <p>
+                Two-color Risograph sleeve system, poster grids, and catalog
+                numbering architecture for physical releases.
+              </p>
+              <div class="card-footer-row">
+                <button type="button" class="open-modal-btn">
+                  Open Case Study
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article
+            class="print-card tilt-slight-left"
+            data-category="web"
+            data-title="Editorial Archive &amp; Reading Room"
+            data-year="2025"
+            data-role="UI Design &amp; Web Accessibility"
+            data-stack="Semantic HTML, CSS Variables, Vanilla JS"
+            data-summary="Long-form publishing layout engineered for distraction-free reading, adjustable typography scales, and footnoted essays."
+            data-challenge="Readers struggled with cramped typography and jarring layout shifts on mobile screens."
+            data-outcome="Implemented fluid clamp() typography, persistent font scaling, and marginalia notes."
+            data-live="#"
+            data-repo="#"
+            tabindex="0"
+          >
+            <div class="tape-strip" aria-hidden="true"></div>
+            <div class="frame-box">
+              <img
+                src="https://images.unsplash.com/photo-1457369804613-52c61a468e7d?auto=format&fit=crop&w=900&q=80"
+                alt="Printed book pages stacked in natural light"
+                loading="lazy"
+              />
+              <svg class="halftone-overlay" aria-hidden="true">
+                <rect width="100%" height="100%" fill="url(#halftone-dots)" />
+              </svg>
+              <span class="frame-number">FRAME 04D</span>
+            </div>
+            <div class="card-body">
+              <span class="card-tag">WEB APP / 2025</span>
+              <h3>Editorial Archive &amp; Reading Room</h3>
+              <p>
+                Long-form digital journal featuring adjustable type scaling,
+                margin notes, and instant client-side search.
+              </p>
+              <div class="card-footer-row">
+                <button type="button" class="open-modal-btn">
+                  Open Case Study
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+          <article
+            class="print-card tilt-left"
+            data-category="photography"
+            data-title="Concrete &amp; Morning Shadow Study"
+            data-year="2025"
+            data-role="Architectural Photography"
+            data-stack="50mm Lens, Monochrome Profiles"
+            data-summary="A six-month study documenting geometric light angles across brutalist civic buildings in Boston and New York at dawn."
+            data-challenge="Capturing crisp shadow lines without losing mid-tone concrete surface texture."
+            data-outcome="Exhibited as a 16-panel contact sheet installation and published as an archival photo book."
+            data-live="#"
+            data-repo="#"
+            tabindex="0"
+          >
+            <div class="tape-strip" aria-hidden="true"></div>
+            <div class="frame-box">
+              <img
+                src="https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=900&q=80"
+                alt="Geometric sunlight shadows cast across a textured wall"
+                loading="lazy"
+              />
+              <svg class="halftone-overlay" aria-hidden="true">
+                <rect width="100%" height="100%" fill="url(#halftone-dots)" />
+              </svg>
+              <span class="frame-number">FRAME 05E</span>
+            </div>
+            <div class="card-body">
+              <span class="card-tag">PHOTOGRAPHY / 2025</span>
+              <h3>Concrete &amp; Morning Shadow Study</h3>
+              <p>
+                Architectural study examining hard morning light and raw surface
+                textures across urban structures.
+              </p>
+              <div class="card-footer-row">
+                <button type="button" class="open-modal-btn">
+                  Open Case Study
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 6 -->
+          <article
+            class="print-card tilt-right"
+            data-category="design"
+            data-title="Botanical Apothecary Packaging"
+            data-year="2024"
+            data-role="Brand Identity &amp; Packaging Design"
+            data-stack="Kraft Stock, Custom Die-Lines, Editorial Serif"
+            data-summary="Tactile label system and batch-numbering stamps for a Portland small-batch herbal apothecary."
+            data-challenge="Small production runs meant each batch needed hand-stamped dates and ingredient variations."
+            data-outcome="Designed reusable rubber-stamp zones directly into the label grid to reduce print overhead."
+            data-live="#"
+            data-repo="#"
+            tabindex="0"
+          >
+            <div class="tape-strip" aria-hidden="true"></div>
+            <div class="frame-box">
+              <img
+                src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=900&q=80"
+                alt="Minimalist printed stationery and paper samples"
+                loading="lazy"
+              />
+              <svg class="halftone-overlay" aria-hidden="true">
+                <rect width="100%" height="100%" fill="url(#halftone-dots)" />
+              </svg>
+              <span class="frame-number">FRAME 06F</span>
+            </div>
+            <div class="card-body">
+              <span class="card-tag">VISUAL DESIGN / 2024</span>
+              <h3>Botanical Apothecary Packaging</h3>
+              <p>
+                Batch-stamped Kraft paper labels and typographic hierarchy
+                designed for small-run botanical goods.
+              </p>
+              <div class="card-footer-row">
+                <button type="button" class="open-modal-btn">
+                  Open Case Study
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+        <p id="emptyFilterMsg" class="empty-msg" hidden>
+          No projects match your current filter or keyword.
+        </p>
+      </section>
+
+      <div class="checker-divider" aria-hidden="true">
+        <svg width="100%" height="12">
+          <rect width="100%" height="12" fill="url(#checker-strip)" />
+        </svg>
+      </div>
+
+      <!-- 02. Services / Capabilities -->
+      <section id="services" class="section-block">
+        <div class="section-head">
+          <div>
+            <span class="section-index">SECTION 02</span>
+            <h2>Services &amp; Deliverables</h2>
+          </div>
+        </div>
+
+        <div class="services-grid">
+          <div class="pinned-note tilt-slight-left">
+            <span class="staple" aria-hidden="true"></span>
+            <span class="card-tag">01 / WEB ENGINEERING</span>
+            <h3>Frontend &amp; Marketing Sites</h3>
+            <p>
+              Hand-coded HTML, CSS, and JavaScript websites engineered for
+              instant load times, WCAG accessibility, and zero recurring
+              framework bloat.
+            </p>
+            <ul class="bullet-specs">
+              <li>Portfolio &amp; studio websites</li>
+              <li>Interactive browser tools &amp; calculators</li>
+              <li>Responsive design &amp; Core Web Vitals audits</li>
+            </ul>
+          </div>
+
+          <div class="pinned-note tilt-slight-right">
+            <span class="staple" aria-hidden="true"></span>
+            <span class="card-tag">02 / VISUAL SYSTEMS</span>
+            <h3>Brand &amp; Editorial Design</h3>
+            <p>
+              Distinctive visual identities, print-ready zines, packaging
+              layouts, and typographic guidelines built around tactile
+              materials.
+            </p>
+            <ul class="bullet-specs">
+              <li>Identity systems &amp; art direction</li>
+              <li>Print layouts, posters &amp; packaging</li>
+              <li>Design tokens &amp; component kits</li>
+            </ul>
+          </div>
+
+          <div class="pinned-note tilt-slight-left">
+            <span class="staple" aria-hidden="true"></span>
+            <span class="card-tag">03 / IMAGING</span>
+            <h3>Documentary Photography</h3>
+            <p>
+              On-location event coverage, architectural studies, and product
+              storytelling finished with consistent film-inspired color grading.
+            </p>
+            <ul class="bullet-specs">
+              <li>Live performance &amp; venue coverage</li>
+              <li>Editorial portraits &amp; studio stories</li>
+              <li>Print curation &amp; retouching</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <div class="checker-divider" aria-hidden="true">
+        <svg width="100%" height="12">
+          <rect width="100%" height="12" fill="url(#checker-strip)" />
+        </svg>
+      </div>
+
+      <!-- 03. Experience & 04. Toolkit Split -->
+      <section class="split-ledger">
+        <div id="experience" class="ledger-panel">
+          <span class="section-index">SECTION 03</span>
+          <h2>Experience &amp; Education</h2>
+          <div class="timeline-list">
+            <div class="timeline-item">
+              <span class="timeline-date">2024 — PRESENT</span>
+              <h3>
+                Principal Designer &amp; Frontend Developer — Kodex Designs
+              </h3>
+              <p>
+                Partnering with creative agencies, startups, and independent
+                brands across North America to ship custom websites, visual
+                identities, and editorial campaigns.
+              </p>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-date">2022 — 2024</span>
+              <h3>
+                Senior Visual &amp; Web Designer — Mercer &amp; Co. Studio
+              </h3>
+              <p>
+                Directed design systems, editorial photography shoots, and
+                static web deployments for cultural institutions and consumer
+                launches.
+              </p>
+            </div>
+            <div class="timeline-item">
+              <span class="timeline-date">2018 — 2022</span>
+              <h3>B.F.A. in Graphic Design &amp; Interactive Media</h3>
+              <p>
+                School of Visual Arts (SVA), New York — Focused on editorial
+                typography, grid systems, human-computer interaction, and analog
+                photography.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div id="skills" class="ledger-panel">
+          <span class="section-index">SECTION 04</span>
+          <h2>Toolkit &amp; Stack</h2>
+          <p class="panel-intro">
+            Tools used daily across code, print production, and visual
+            direction.
+          </p>
+
+          <div class="skill-group">
+            <h3>Frontend &amp; Web</h3>
+            <div class="tag-cloud">
+              <span class="tool-tag">HTML5 / Semantic Markup</span>
+              <span class="tool-tag">CSS3 / Grid / Custom Properties</span>
+              <span class="tool-tag">Vanilla JavaScript (ES6+)</span>
+              <span class="tool-tag">SVG &amp; Canvas</span>
+              <span class="tool-tag">WCAG 2.2 Accessibility</span>
+              <span class="tool-tag">Git / Netlify / GitHub Pages</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>Design &amp; Print</h3>
+            <div class="tag-cloud">
+              <span class="tool-tag">Figma</span>
+              <span class="tool-tag">Editorial Typography</span>
+              <span class="tool-tag">Risograph &amp; CMYK Prepress</span>
+              <span class="tool-tag">Design Systems</span>
+            </div>
+          </div>
+
+          <div class="skill-group">
+            <h3>Photography &amp; Motion</h3>
+            <div class="tag-cloud">
+              <span class="tool-tag">RAW Color Grading</span>
+              <span class="tool-tag">35mm &amp; Digital Capture</span>
+              <span class="tool-tag">Lightroom / Capture One</span>
+              <span class="tool-tag">Short-Form Sequencing</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="checker-divider" aria-hidden="true">
+        <svg width="100%" height="12">
+          <rect width="100%" height="12" fill="url(#checker-strip)" />
+        </svg>
+      </div>
+
+      <!-- 05. Client & Collaborator Notes -->
+      <section id="testimonials" class="section-block">
+        <div class="section-head">
+          <div>
+            <span class="section-index">SECTION 05</span>
+            <h2>Collaborator Notes</h2>
+          </div>
+        </div>
+
+        <div class="notes-grid">
+          <blockquote class="quote-slip tilt-slight-left">
+            <p>
+              “Delivered a fast, memorable site that stood completely apart from
+              every generic template in our space. Zero bloat and effortless for
+              our editorial team to maintain.”
+            </p>
+            <footer>
+              — Hannah Brooks, Managing Editor at Northbound Press
+            </footer>
+          </blockquote>
+
+          <blockquote class="quote-slip tilt-slight-right">
+            <p>
+              “Sharp eye for light and pacing. The live concert contact sheets
+              gave our album rollout an authentic physical texture our listeners
+              loved.”
+            </p>
+            <footer>
+              — Marcus Vance, Creative Director at Sublevel Records
+            </footer>
+          </blockquote>
+
+          <blockquote class="quote-slip tilt-slight-left">
+            <p>
+              “Reliable from kickoff through launch week. Every layout decision
+              was backed by clear reasoning and shipped ahead of schedule during
+              our flagship product release.”
+            </p>
+            <footer>— Claire Holloway, VP of Brand at Fieldwork Goods</footer>
+          </blockquote>
+
+          <blockquote class="quote-slip tilt-slight-right">
+            <p>
+              “Rare to find someone equally comfortable setting type for print
+              packaging and writing clean, accessible frontend code without
+              relying on heavy libraries.”
+            </p>
+            <footer>— Devon Callahan, Co-Founder at Harborline Studio</footer>
+          </blockquote>
+        </div>
+      </section>
+
+      <div class="checker-divider" aria-hidden="true">
+        <svg width="100%" height="12">
+          <rect width="100%" height="12" fill="url(#checker-strip)" />
+        </svg>
+      </div>
+
+      <!-- 06. Contact & Direct Inquiry -->
+      <section id="contact" class="section-block">
+        <div class="contact-wrapper">
+          <div class="contact-info">
+            <span class="section-index">SECTION 06</span>
+            <h2>Start a Conversation</h2>
+            <p>
+              Have a project brief, timeline, or collaboration idea? Send a note
+              using the form or copy my direct email address below.
+            </p>
+
+            <div class="direct-box">
+              <span class="card-tag">DIRECT DISPATCH</span>
+              <div class="email-copy-row">
+                <code id="emailAddress">hello@kodexdesigns.com</code>
+                <button type="button" class="util-btn" id="copyEmailBtn">
+                  Copy Email
+                </button>
+              </div>
+              <span
+                id="copyStatus"
+                class="copy-feedback"
+                role="status"
+                aria-live="polite"
+              ></span>
+            </div>
+
+            <ul class="social-list">
+              <li>
+                <a
+                  href="https://github.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >GitHub</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://instagram.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >Instagram</a
+                >
+              </li>
+              <li>
+                <a
+                  href="https://linkedin.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >LinkedIn</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <form id="contactForm" class="zine-form" novalidate>
+            <div class="form-row">
+              <label for="senderName">Your Name</label>
+              <input
+                type="text"
+                id="senderName"
+                name="name"
+                required
+                placeholder="Jordan Taylor"
+              />
+            </div>
+
+            <div class="form-row">
+              <label for="senderEmail">Email Address</label>
+              <input
+                type="email"
+                id="senderEmail"
+                name="email"
+                required
+                placeholder="jordan@company.com"
+              />
+            </div>
+
+            <div class="form-row">
+              <label for="projectScope">Scope</label>
+              <select id="projectScope" name="scope">
+                <option value="Website Build">
+                  Website Design &amp; Build
+                </option>
+                <option value="Visual Identity">
+                  Brand &amp; Print Identity
+                </option>
+                <option value="Photography">Photography Commission</option>
+                <option value="Other">General Inquiry</option>
+              </select>
+            </div>
+
+            <div class="form-row">
+              <label for="message">Project Details</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                required
+                placeholder="Tell me about your goals, timeline, and deliverables..."
+              ></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn-primary">Send Message</button>
+              <span
+                id="formStatus"
+                class="form-status"
+                role="status"
+                aria-live="polite"
+              ></span>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="zine-footer">
+      <span>© 2026 Kodex Designs — HAND-CODED PORTFOLIO</span>
+      <a href="#top" id="backToTop">Back to Top ↑</a>
+    </footer>
+
+    <!-- Case Study Lightbox Modal -->
+    <dialog id="caseModal" class="case-modal" aria-labelledby="modalTitle">
+      <div class="modal-inner">
+        <div class="modal-top">
+          <span id="modalMeta" class="card-tag">CASE STUDY</span>
+          <button type="button" class="util-btn" id="closeModalBtn">
+            Close [ESC]
+          </button>
+        </div>
+
+        <div class="modal-media">
+          <img id="modalImg" src="" alt="" />
+          <svg class="halftone-overlay" aria-hidden="true">
+            <rect width="100%" height="100%" fill="url(#halftone-dots)" />
+          </svg>
+        </div>
+
+        <h2 id="modalTitle">Project Title</h2>
+        <p id="modalSummary" class="modal-lead"></p>
+
+        <div class="modal-grid">
+          <div>
+            <h4>Role &amp; Stack</h4>
+            <p id="modalRole"></p>
+            <p id="modalStack" class="mono-small"></p>
+          </div>
+          <div>
+            <h4>Challenge</h4>
+            <p id="modalChallenge"></p>
+          </div>
+          <div>
+            <h4>Outcome</h4>
+            <p id="modalOutcome"></p>
+          </div>
+        </div>
+
+        <div class="modal-links">
+          <a
+            id="modalLiveLink"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-primary"
+            >View Live Project</a
+          >
+          <a
+            id="modalRepoLink"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn-secondary"
+            >Source / Archive</a
+          >
+        </div>
+      </div>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
